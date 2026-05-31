@@ -1,0 +1,2 @@
+# wenjianyasuo_HuffmanTree
+基于HuffmanTree的C语言文件压缩代码实现（CUI与GUI两种实现方式）
